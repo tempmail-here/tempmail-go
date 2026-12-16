@@ -2,15 +2,15 @@
 
 Receive email in applications you control with the [TempMail.here](https://tempmail.here/) API. This client uses Go 1.23+ and the standard library. All operations accept a context and respect cancellation.
 
-## Install from source
+## Install
 
-Until a tagged release is available, clone the source next to your Go module. Run these commands in your application module.
+Run this in your Go module with Go 1.23 or later.
 
 ```sh
-git clone https://github.com/tempmail-here/tempmail-go.git ../tempmail-go
-go mod edit -replace github.com/tempmail-here/tempmail-go=../tempmail-go
-go get github.com/tempmail-here/tempmail-go
+go get github.com/tempmail-here/tempmail-go@v0.1.0
 ```
+
+If you previously used the local checkout, remove its `replace` directive from `go.mod` before installing the tagged version.
 
 ## Check your allowance
 
